@@ -1,2 +1,2 @@
 Usage:\
-`my-ignore-check [single pathname]`
+`my-check-ignore [single pathname]`

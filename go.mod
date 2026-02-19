@@ -1,4 +1,4 @@
-module my-ignore-check
+module my-check-ignore
 
 go 1.22.2
 
